@@ -1,0 +1,31 @@
+/* संपूर्ण स्क्रीन कव्हर करण्यासाठी */
+.app-container {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    background-color: #f4f6f9;
+}
+
+/* उजवीकडील पूर्ण भाग */
+.main-wrapper {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    /* उरलेली सर्व जागा घेण्यासाठी */
+    overflow: hidden;
+}
+
+/* ज्या भागात तुमचा डॅशबोर्ड दिसेल तो पांढरा भाग */
+.content-area {
+    flex: 1;
+    padding: 20px;
+    background-color: #f4f6f9;
+    overflow-y: auto;
+    /* पेज मोठे असल्यास स्क्रोल येण्यासाठी */
+}
+
+/* ब्राउझरचा डीफॉल्ट मार्जिन काढण्यासाठी (जर तुमच्या styles.css मध्ये नसेल तर) */
+:host {
+    display: block;
+}

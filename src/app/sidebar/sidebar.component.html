@@ -1,0 +1,34 @@
+<aside class="sidebar" [ngClass]="{ 'collapsed': isSidebarCollapsed }">
+    <nav class="menu">
+        <a routerLink="/dashboard" title="Main Dashboard">
+            <span class="icon">📊</span>
+            <span class="menu-text" *ngIf="!isSidebarCollapsed">Main Dashboard</span>
+        </a>
+
+        <a (click)="toggleMenu('profile')" title="Masters">
+            <span class="icon">👤</span>
+            <span class="menu-text" *ngIf="!isSidebarCollapsed">Masters {{ openMenus['profile'] ? '▲' : '▼' }}</span>
+        </a>
+
+        <div *ngIf="openMenus['profile'] && !isSidebarCollapsed">
+            <div class="dropdown-content">
+                <a routerLink="/contact-master">Contact Master</a>
+            </div>
+            <div class="dropdown-content">
+                <a routerLink="/profile">Department Master</a>
+            </div>
+            <div class="dropdown-content">
+                <a routerLink="/profile">RFID Tag Master</a>
+            </div>
+        </div>
+
+        <a (click)="toggleMenu('settings')" title="Settings">
+            <span class="icon">⚙️</span>
+            <span class="menu-text" *ngIf="!isSidebarCollapsed">Settings {{ openMenus['settings'] ? '▲' : '▼' }}</span>
+        </a>
+
+        <div class="dropdown-content" *ngIf="openMenus['settings'] && !isSidebarCollapsed">
+            <a routerLink="/settings">General</a>
+        </div>
+    </nav>
+</aside>

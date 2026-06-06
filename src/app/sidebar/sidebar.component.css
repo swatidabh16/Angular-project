@@ -1,0 +1,52 @@
+/* मुख्य साईडबारची डिझाईन */
+.sidebar {
+    width: 250px;
+    /* ओपन असतानाची रुंदी */
+    height: 100%;
+    background-color: #2c3e50;
+    color: white;
+    transition: width 0.3s ease;
+    /* साईडबार स्मूथ (smooth) ओपन-क्लोज होण्यासाठी */
+    overflow-x: hidden;
+}
+
+/* जेव्हा साईडबार क्लोज (collapsed) असेल */
+.sidebar.collapsed {
+    width: 60px;
+    /* क्लोज झाल्यावर फक्त आयकॉन्स दिसतील एवढीच रुंदी */
+}
+
+/* मेनूच्या लिंक्सची डिझाईन */
+.menu a {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+    white-space: nowrap;
+    /* टेक्स्ट खाली येऊ नये म्हणून */
+}
+
+.menu a:hover {
+    background-color: #34495e;
+}
+
+/* आयकॉनची डिझाईन */
+.icon {
+    font-size: 20px;
+    min-width: 30px;
+    text-align: center;
+}
+
+/* टेक्स्टची डिझाईन */
+.menu-text {
+    margin-left: 10px;
+}
+
+/* ड्रॉपडाऊन मेनू */
+.dropdown-content a {
+    padding-left: 45px;
+    /* सब-मेनू थोडा आतून दिसण्यासाठी */
+    background-color: #1a252f;
+}

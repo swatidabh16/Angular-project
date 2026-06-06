@@ -1,0 +1,61 @@
+/* Keep the form fields in a single row */
+.inline-form {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+.inline-form .form-group {
+    flex: 1;
+    margin-bottom: 0;
+}
+
+/* Align buttons to the right side */
+.button-group-right {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+}
+
+.master-container {
+    background: #fff;
+    padding: 20px;
+    margin-top: 10px;
+    border-radius: 8px;
+
+}
+
+/* Table styling */
+.table-container {
+    background: #fff;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+/* Search field styling */
+.search-field {
+    margin-bottom: 15px;
+    width: 200px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Table header and cell styling */
+table th,
+table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+/* Pagination styling */
+.pagination {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}

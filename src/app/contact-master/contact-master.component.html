@@ -1,0 +1,57 @@
+<app-header></app-header>
+<div style="display: flex; height: calc(100vh - 60px);">
+    <app-sidebar></app-sidebar>
+    <div style="flex: 1; padding: 20px; overflow-y: auto; background-color: #f4f7f6;">
+
+        <div class="master-container">
+            <h2>Contact Master</h2>
+            <form [formGroup]="contactForm" (ngSubmit)="onSave()" class="inline-form">
+                <div class="form-group">
+                    <input type="text" formControlName="contactName" (input)="onNameInput($event)"
+                        placeholder="Contact Name">
+                </div>
+                <div class="form-group">
+                    <input type="email" formControlName="email" (input)="onEmailInput($event)"
+                        placeholder="Email Address">
+                </div>
+                <div class="button-group-right">
+                    <button type="submit" class="btn-save" [disabled]="contactForm.invalid">Save</button>
+                    <button type="button" class="btn-cancel" (click)="onCancel()">Cancel</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="table-container">
+            <input type="text" placeholder="Search contacts" class="search-field">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Sr No</th>
+                        <th>Contact Name</th>
+                        <th>Email ID</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>John Doe</td>
+                        <td>john&#64;example.com</td>
+                        <td>
+                            <button>Edit</button>
+                            <button>Delete</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="pagination">
+                <select>
+                    <option>10</option>
+                    <option>20</option>
+                </select>
+                <span>&laquo; Prev | Next &raquo;</span>
+            </div>
+        </div>
+    </div>
+</div>
